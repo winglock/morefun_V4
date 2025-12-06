@@ -1,0 +1,19 @@
+{
+  "name": "morefun-project",
+  "version": "1.0.0",
+  "description": "Web3 Game Platform - MemeCore",
+  "private": true,
+  "workspaces": [
+    "morefun-contracts",
+    "morefun-backend",
+    "morefun-frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"yarn workspace morefun-backend dev\" \"yarn workspace morefun-frontend dev\"",
+    "build": "yarn workspace morefun-contracts build && yarn workspace morefun-backend build && yarn workspace morefun-frontend build",
+    "test": "yarn workspace morefun-contracts test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
